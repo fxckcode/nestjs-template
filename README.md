@@ -5,8 +5,8 @@
 [![NestJS](https://img.shields.io/badge/NestJS-12-red?logo=nestjs)](https://nestjs.com)
 [![Prisma](https://img.shields.io/badge/Prisma-7-blue?logo=prisma)](https://prisma.io)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript)](https://www.typescriptlang.org)
-[![Node](https://img.shields.io/badge/Node-22-339933?logo=nodedotjs)](https://nodejs.org)
-[![pnpm](https://img.shields.io/badge/pnpm-10-F69220?logo=pnpm)](https://pnpm.io)
+[![Node](https://img.shields.io/badge/Node-26-339933?logo=nodedotjs)](https://nodejs.org)
+[![pnpm](https://img.shields.io/badge/pnpm-12-F69220?logo=pnpm)](https://pnpm.io)
 
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?logo=github)](https://github.com/new?template_name=nestjs-template&template_owner=fxckcode)
 
@@ -18,8 +18,8 @@ Base template for **NestJS 12** backend applications with **Prisma ORM**, **Post
 |-------|-----------|
 | **Framework** | NestJS 12 |
 | **Language** | TypeScript (strict) |
-| **ORM** | Prisma 7 + PostgreSQL 17 |
-| **Cache** | Redis 7 (ioredis) |
+| **ORM** | Prisma 7 + PostgreSQL 18 |
+| **Cache** | Redis 8 (ioredis) |
 | **Validation** | Joi (config) + your choice (Zod / class-validator) |
 | **Docs** | Swagger / OpenAPI |
 | **Testing** | Vitest + supertest |
