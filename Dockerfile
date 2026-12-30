@@ -1,7 +1,7 @@
-FROM node:22-alpine AS base
+FROM node:25-alpine AS base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable
+RUN npm install -g --force corepack && corepack enable
 WORKDIR /app
 
 FROM base AS dependencies
