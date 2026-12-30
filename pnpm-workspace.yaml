@@ -1,4 +1,10 @@
 allowBuilds:
   '@prisma/engines': true
   prisma: true
-  unrs-resolver: true
+  '@scarf/scarf': false
+overrides:
+  # Security patches for versions pinned exactly by the Prisma CLI.
+  # Remove once Prisma ships them.
+  '@prisma/config>effect': ^3.22.1
+  'prisma>mysql2': ^3.25.0
+  '@nestjs/cli>minimatch': ^11.0.25
